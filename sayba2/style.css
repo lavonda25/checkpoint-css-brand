@@ -1,0 +1,221 @@
+
+input[type=text] {
+font-weight: 300 ;
+color: #333;
+line-height: 1.625; 
+backdrop-filter: blur(50px);
+background-image: url( //addsearch.com/logo/AAAAAA-20.png );
+border: 1px solid #eee ;
+border-radius: 10px ;
+width: 25% ;
+height: 8px;
+padding: 15px ;
+margin-top: 5px;
+margin-left: 50px;
+cursor: auto ;
+}
+header{
+ background-color:#A8DF8E ;
+  color: rgb(0, 0, 0); 
+  text-align: center;
+ font-family: Verdana, Geneva, Tahoma, sans-serif;
+ font-size: 15px;
+  width: 100%;
+  position: relative;
+  display: inline-block;
+  animation: move   ;
+ 
+}
+
+@keyframes move {
+  from {
+    left: 800px;
+  }
+  to {
+    left: -4800px;
+    
+  }
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Cabin&display=swap');
+
+body{
+  background-color: white;
+}
+
+*{
+  margin: 0px;
+  padding: 0px;
+  font:  1.05em "Cabin",sans-serif;
+}
+
+.nav1{
+  width: 100%;
+  margin: 0 auto;
+  background-color: #ffffff;
+  position: sticky;
+  top: 0px;  
+}
+
+.nav1 ul{
+  list-style-type: none;
+}
+#logo{
+    width: 25%;
+
+}
+.nav1 ul li{
+  float: left;
+  width: 10%;
+  text-align: center;
+  position: relative;
+}
+
+.nav1 ul::after{
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.nav1 a{
+  display: block;
+  text-decoration: none;
+  color: black;
+  border-bottom: 2px solid rgba(237, 119, 95, 0);
+  padding: 10px 0px;
+  transition: ease-in-out 0.3s;
+}
+
+.nav1 a:hover{
+  color: #ED775F;
+  border-bottom: 2px solid rgba(237, 119, 95, 1);
+  transition: ease-in-out 0.3s;
+}
+footer{
+    background-color: #A8DF8E;
+}
+ * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    ::selection {
+      background: black;
+      color: white;
+    }
+
+    ::-moz-selection {
+      background: black;
+      color: white;
+    }
+
+    body {
+      position: relative;
+      margin: 2rem;
+      padding: 2.5rem;
+      font-family: "Spectral", serif;
+      font-size: 1rem;
+      
+    }
+
+    body::-webkit-scrollbar {
+      width: 0.5rem;
+    }
+
+    body::-webkit-scrollbar-thumb {
+      border: 0.25rem solid #70380a6b;
+    }
+/*
+    .flower {
+      float: right;
+      margin-right: -11rem;
+      height:25rem;
+      shape-outside: url("https://raw.githubusercontent.com/melipi/img-repo/main/flower-silhouette.png");
+      shape-margin: 2rem;
+    }*/
+
+    .excerpt {
+      margin: 0 auto;
+      columns: 22rem auto;
+      column-gap: 1.5rem;
+      background: white;
+    }
+
+    h1, h2, h3 {
+      font-weight: 400;
+      text-align: center;
+    }
+    h1{
+        font-family: "Fleur De Leah " ;
+        text-align: center;
+         font-style: italic;
+        
+    }
+    body{
+        overflow-x: hidden;
+    }
+
+    .title__first {
+      margin: 3rem 0 -2.5rem 0;
+      padding-left: 2rem;
+      font-size: 2.5rem;
+      font-style: italic;
+      text-align: left;
+    }
+
+    .title__second {
+      font-size: 5rem;
+      text-align: left;
+    }
+
+    h2 {
+      margin-top: 1rem;
+      font-size: 1.25rem;
+      line-height: 2rem;
+      font-style: italic;
+      font-family: "Fleur De Leah " ;
+    }
+
+
+    p {
+      text-align: center;
+      margin: 1rem 0;
+      line-height: 1.5rem;
+      
+    }
+
+    p:first-of-type:first-letter {
+      padding: 0.25rem;
+      margin: -1rem 0.25rem -0.25rem 0;
+      font-family: "Fleur De Leah";
+      font-size: 3rem;
+    }
+
+    p:first-of-type {
+      font-size: 1.25rem;
+      line-height: 2rem;
+      font-style: italic;
+      margin-bottom: 2rem;
+    }
+
+
+
+article{
+    border:  5px solid black;
+}
+
+.hero{display: flex;}
+
+
+
+
+
+
+
+
+
+
+
+
